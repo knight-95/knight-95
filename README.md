@@ -1,100 +1,109 @@
 <h1 align="center">Hi 👋, I'm Yash Gupta</h1>
-<h3 align="center">Working at FinTech | Full Stack Developer | Blockchain | Open-Source Contributor from India</h3>
+<h3 align="center">AI & Data Systems @ Salesforce (Agentforce & Data 360) | Ex-SWE @ NRI FinTech | Applied ML, Verifiable RAG & Distributed Systems</h3>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=knight-95&label=Profile%20views&color=0e75b6&style=flat" alt="knight-95" />
+  <a href="https://yashugupta.netlify.app/" target="_blank">
+    <img src="https://img.shields.io/badge/Portfolio-yashugupta.netlify.app-0e75b6?style=flat&logo=google-chrome&logoColor=white" alt="Portfolio" />
+  </a>
+  <a href="mailto:yashgupta013.in@gmail.com">
+    <img src="https://img.shields.io/badge/Email-yashgupta013.in%40gmail.com-D14836?style=flat&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+</p>
 
 <br>
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=knight-95&label=Profile%20views&color=0e75b6&style=flat" alt="knight-95" /> </p>
-<img align="right" alt="Coding" width="400" src="https://utkuhalis.com.tr/img/cover/home-right.gif">
 
-- 👨‍💻  Software Engineer at **Nomura Research Institute FT**
-- 🏆  Winner of **Ethereum + Polygon Track** at Vashisht 2023
-- 🔭  I’m currently working on **FinTech Projects**
+- 🔭 **Currently working on:** Production AI & data systems at **Salesforce** (**Agentforce** & **Salesforce Data 360 / Data Cloud**)—focusing on agent orchestration, LLM grounding reliability, and enterprise data ingestion pipelines.
+- 🧠 **AI/ML & Research Focus:** Citation-grounded RAG architectures (**Legal RAG**, **GRC-Robo**), LLM fine-tuning (**LoRA**, **RLAIF**), hybrid retrieval (BM25 + dense vectors), and survival analysis for predictive modeling.
+- 💼 **Previously:**
+  - **Nomura Research Institute Financial Technologies (NRI FinTech):** Engineered Java, Spring Batch & Apache Kafka settlement and batch ingestion pipelines for the **Colombo Stock Exchange** and **AUSIEX** (*Shining Star Award* recipient for iGV Sri Lanka CCP delivery).
+  - **MetaWork Labs:** Built a survival-analysis predictive dialing engine modeled on 6.7M+ call records on Azure Kubernetes Service (AKS), alongside Next.js & TypeScript web applications.
+- 🏆 **Certifications & Honors:** **2x Salesforce Certified** (*Data 360 Consultant*, *Platform Administrator*) | Winner of **Ethereum + Polygon Track** at Vashisht 2023.
+- 💬 **Ask me about:** `Agentic AI`, `Verifiable RAG`, `LLM Fine-Tuning`, `Python`, `Java`, `Apache Kafka`, `Distributed Systems`
+- 👨‍💻 **All of my projects are available at:** <a href="https://yashugupta.netlify.app/" target="_blank">yashugupta.netlify.app</a>
 
-- 🌱  I’m currently learning **AI/ML**
+---
 
-- 🙋🏻‍♂️  I’m looking to collaborate on **Open Source Projects, DSA Practicing, Participating in Hackathons**
+<h2 align="left">🚀 Featured AI/ML & Systems Work</h2>
 
-- 🤝  I’m looking for help with **Smart Contracts**
+| Project / System | Focus Area | Highlights |
+| :--- | :--- | :--- |
+| **GRC-Robo** | LLM Fine-Tuning & RAG | Fine-tuned **Llama-3.1-8B** with **LoRA & RLAIF** (`0.84` macro-F1 vs. `0.62` baseline) paired with a domain RAG pipeline (`0.87` Recall@5) |
+| **Citation-Grounded Legal RAG** | Verifiable Retrieval | Hybrid BM25 + dense vector retrieval (`0.86` Recall@5, `0.74` MRR) engineered for clause-level auditability and hallucination reduction |
+| **Predictive Dialing Engine** | Applied ML & Cloud | Kaplan-Meier & Cox Proportional Hazards survival modeling across **6.7M+ call records** on **AKS**, lifting utilization from `70%` to `90%+` |
 
-- 👨‍💻  All of my projects are available at <a href="https://yashugupta.netlify.app/" target="_blank">Portfolio</a>
-<!-- - 👨‍💻  All of my projects are available at [https://raw-portfolio.netlify.app/](https://raw-portfolio.netlify.app/) -->
+---
 
-- 💬  Ask me about **React, Solidity, Web Dev**
+<h2 align="left">💻 Tech Stack</h2>
 
-- 📫  How to reach me **yashgupta013.in@gmail.com**
+**AI, ML & Data**
+<p align="left">
+  <img src="https://img.shields.io/badge/Agentforce-00A1E0?style=for-the-badge&logo=salesforce&logoColor=white" alt="Agentforce" />
+  <img src="https://img.shields.io/badge/Salesforce_Data_360-00A1E0?style=for-the-badge&logo=salesforce&logoColor=white" alt="Salesforce Data 360" />
+  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" alt="PyTorch" />
+  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" alt="LangChain" />
+  <img src="https://img.shields.io/badge/RAG_%26_Hybrid_Retrieval-4B0082?style=for-the-badge" alt="RAG" />
+  <img src="https://img.shields.io/badge/LoRA_%26_RLAIF-2E8B57?style=for-the-badge" alt="LoRA and RLAIF" />
+  <img src="https://img.shields.io/badge/Apache_Kafka-231F20?style=for-the-badge&logo=apachekafka&logoColor=white" alt="Apache Kafka" />
+</p>
 
-
-
-###
-<br>
-<h2 align="left">💻 Tech Stack:</h2>
-
+**Languages, Backend & Cloud**
 <div align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="50" width="62" alt="html5 logo"  />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="50" width="62" alt="css3 logo"  />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="50" width="62" alt="javascript logo"  />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bootstrap/bootstrap-original.svg" height="50" width="62" alt="bootstrap logo"  />
-  <img src="https://static-00.iconduck.com/assets.00/tailwind-css-icon-512x307-1v56l8ed.png" height="50" width="62" alt="tailwindcss logo"  />
-  <img src="https://www.coffeeclass.io/logos/chakra-ui.png" height="50" width="52" alt="Chakra UI Logo"/>
-  <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/96/Sass_Logo_Color.svg/1280px-Sass_Logo_Color.svg.png" height="50" width="62" alt="sass logo"  />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" height="50" width="62" alt="mongodb logo"  />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/express/express-original.svg" height="50" width="62" alt="express logo"  />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="50" width="62" alt="react logo"  />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" height="50" width="62" alt="nodejs logo"  />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" height="50" width="62" alt="mysql logo"  />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" height="50" width="62" alt="java logo"  />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" height="50" width="62" alt="cplusplus logo"  />
-  <img src="https://www.logosvgpng.com/wp-content/uploads/2018/10/solidity-logo-vector.png" height="50" width="72" alt="Solidity logo"  />
-  <img src="https://static-00.iconduck.com/assets.00/next-js-icon-512x512-zuauazrk.png" height="50" width="60" alt="Next JS"/>
-  <img src="https://static-00.iconduck.com/assets.00/file-type-angular-icon-1907x2048-tobdkjt1.png" height="50" width="62" alt="Angular logo"  />
-  <img src="https://vscjava.gallerycdn.vsassets.io/extensions/vscjava/vscode-spring-boot-dashboard/0.13.2023072200/1689984300042/Microsoft.VisualStudio.Services.Icons.Default" height="55" width="62" alt="Spring Boot logo"  />
-  <img src="https://cdn.worldvectorlogo.com/logos/spring-3.svg" height="50" width="62" alt="Angular logo"  />
-   <img src="https://static-00.iconduck.com/assets.00/hibernate-icon-1965x2048-cl94vxbt.png" height="50" width="62" alt="Hibernate logo"  />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" height="45" width="55" alt="Python" title="Python" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg" height="45" width="55" alt="Java" title="Java" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg" height="45" width="55" alt="TypeScript" title="TypeScript" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" height="45" width="55" alt="JavaScript" title="JavaScript" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/cplusplus/cplusplus-original.svg" height="45" width="55" alt="C++" title="C++" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/spring/spring-original.svg" height="45" width="55" alt="Spring Boot" title="Spring Boot" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/fastapi/fastapi-original.svg" height="45" width="55" alt="FastAPI" title="FastAPI" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" height="45" width="55" alt="React" title="React" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nextjs/nextjs-original.svg" height="45" width="55" alt="Next.js" title="Next.js" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nodejs/nodejs-original.svg" height="45" width="55" alt="Node.js" title="Node.js" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/kubernetes/kubernetes-original.svg" height="45" width="55" alt="Kubernetes" title="Kubernetes" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original.svg" height="45" width="55" alt="Docker" title="Docker" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/azure/azure-original.svg" height="45" width="55" alt="Microsoft Azure" title="Microsoft Azure" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/amazonwebservices/amazonwebservices-plain-wordmark.svg" height="45" width="55" alt="AWS" title="AWS" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg" height="45" width="55" alt="PostgreSQL" title="PostgreSQL" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg" height="45" width="55" alt="MySQL" title="MySQL" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mongodb/mongodb-original.svg" height="45" width="55" alt="MongoDB" title="MongoDB" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/solidity/solidity-original.svg" height="45" width="55" alt="Solidity" title="Solidity" />
 </div>
 
-###
-<br>
-<h2 align="left">🤳🏻 Connect with me:</h2>
+---
+
+<h2 align="left">🤳🏻 Connect with me</h2>
 <div align="left">
-  
   <a href="https://www.linkedin.com/in/knight95" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="linkedin logo"  />
+    <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="linkedin logo" />
   </a>
-  
   <a href="https://discord.gg/khgC7HS3Kj" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Discord&logo=discord&label=&color=7289DA&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="discord logo"  />
+    <img src="https://img.shields.io/static/v1?message=Discord&logo=discord&label=&color=7289DA&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="discord logo" />
   </a>
-  
   <a href="https://www.twitter.com/flyingmaroon" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Twitter&logo=twitter&label=&color=1DA1F2&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="twitter logo"  />
+    <img src="https://img.shields.io/static/v1?message=Twitter&logo=twitter&label=&color=1DA1F2&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="twitter logo" />
   </a>
-  
   <a href="https://www.hackerrank.com/yashgupta13_in?hr_r=1" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=HackerRank&logo=hackerrank&label=&color=2EC866&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="hackerrank logo"  />
+    <img src="https://img.shields.io/static/v1?message=HackerRank&logo=hackerrank&label=&color=2EC866&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="hackerrank logo" />
   </a>
-  
 </div>
 
-###
+---
+
+<h2 align="left">📊 GitHub Stats & Badges</h2>
+
+<div align="center">
+  <img src="https://github-readme-stats.vercel.app/api?hide_title=false&hide_rank=false&show_icons=true&include_all_commits=true&count_private=true&disable_animations=false&theme=dracula&locale=en&hide_border=false&username=knight-95" height="150" alt="stats graph" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs?locale=en&hide_title=false&layout=compact&card_width=320&langs_count=5&theme=dracula&hide_border=false&username=knight-95" height="150" alt="languages graph" />
+</div>
 
 <br>
+
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?hide_title=false&hide_rank=false&show_icons=true&include_all_commits=true&count_private=true&disable_animations=false&theme=dracula&locale=en&hide_border=false&username=knight-95" height="150" alt="stats graph"  />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?locale=en&hide_title=false&layout=compact&card_width=320&langs_count=5&theme=dracula&hide_border=false&username=knight-95" height="150" alt="languages graph"  />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=knight-95&theme=dracula" alt="knight-95" />
 </div>
 
-### .
-
+<br>
 
 ![snake gif](https://github.com/knight-95/knight-95/blob/output/github-contribution-grid-snake.gif)
+
 [![An image of @knight95's Holopin badges, which is a link to view their full Holopin profile](https://holopin.me/knight95)](https://holopin.io/@knight95)
-
-
-
-###
-
-<!-- <img align="right" height="200" width="200" src="https://github.com/knight-95/knight-95/blob/main/KnightForever.gif"  /> -->
-<img align="right" height="200" width="200" src="https://giphy.com/gifs/gun-army-warrior-bU9vf2XWgh7H4fR06D"  />
-
-<img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=knight-95&" alt="knight-95" />
-
-###
